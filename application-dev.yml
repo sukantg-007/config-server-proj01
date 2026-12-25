@@ -1,0 +1,3 @@
+app:
+  jwtSecret: TXlTdXBlclNlY3JldEtleUZvckpXVFRva2VuR2VuZXJhdGlvbjIwMjZTaG91bGRCZVZlcnlMb25nQW5kU2VjdXJlIQ==
+  jwtExpTimeInMs: 3600000
