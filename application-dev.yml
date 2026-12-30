@@ -1,6 +1,11 @@
 app:
   jwtSecret: TXlTdXBlclNlY3JldEtleUZvckpXVFRva2VuR2VuZXJhdGlvbjIwMjZTaG91bGRCZVZlcnlMb25nQW5kU2VjdXJlIQ==
   jwtExpTimeInMs: 3600000
+otp:
+  length: 6
+  expiration-minutes: 5
+  cooldown-seconds: 60
+  max-attempts: 3
 spring:
   data:
     redis:
@@ -22,3 +27,5 @@ spring:
           connection-timeout: 5000
           timeout: 5000
           write-timeout: 5000
+
+          
