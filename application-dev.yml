@@ -1,3 +1,24 @@
 app:
   jwtSecret: TXlTdXBlclNlY3JldEtleUZvckpXVFRva2VuR2VuZXJhdGlvbjIwMjZTaG91bGRCZVZlcnlMb25nQW5kU2VjdXJlIQ==
   jwtExpTimeInMs: 3600000
+spring:
+  data:
+    redis:
+      host: localhost
+      port: 6379
+      timeout: 2000ms
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: sukantg.008@gmail.com
+    password: awxc ycjm dbml neav
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+            required: true
+          connection-timeout: 5000
+          timeout: 5000
+          write-timeout: 5000
